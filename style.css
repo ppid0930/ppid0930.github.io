@@ -101,7 +101,12 @@ article > img, .fig img { display: block; width: 100%; height: auto; border-radi
 article > div { display: grid; gap: 6px; align-content: start; }
 .authors { color: var(--soft); }
 .authors strong { color: var(--ink); }
-.venue { color: var(--accent); font-weight: 500; }
+.authors sup { margin-left: 1px; line-height: 0; color: var(--accent); }
+.venue { display: flex; align-items: flex-start; gap: 12px; margin: 4px 0; }
+.venue strong { flex: none; padding: 3px 10px; border-radius: 6px; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 600; }
+.venue p { font-size: 15px; font-weight: 500; line-height: 1.5; padding-top: 2px; }
+.venue span { display: block; color: var(--soft); font-size: 14px; font-weight: 400; }
+.note { color: var(--soft); font-size: 14px; }
 article .links { margin-top: 6px; }
 summary { width: fit-content; padding: 10px 0; color: var(--accent); font-size: 15px; cursor: pointer; }
 pre { margin: 0; padding: 14px 16px; overflow-x: auto; border-radius: 8px; background: var(--code); font: 13px/1.6 Consolas, monospace; overflow-wrap: normal; }
