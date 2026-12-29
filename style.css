@@ -1,0 +1,105 @@
+/* 색을 바꾸려면 이 부분만 수정 (light-dark(밝은 화면, 어두운 화면)) */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #11161c);
+  --hero: light-dark(#dcebf5, #18293a);
+  --ink: light-dark(#17212b, #e8edf2);
+  --soft: light-dark(#55626f, #a3b0bd);
+  --line: light-dark(#d5dde4, #2f3b47);
+  --accent: light-dark(#0b5688, #86c5ee);
+  --on-accent: light-dark(#ffffff, #0d1a25);
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 "IBM Plex Sans KR", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { max-width: 100%; }
+h1, h2 { font-family: Hahmlet, "Noto Serif KR", serif; font-weight: 600; line-height: 1.15; }
+h1 { font-size: clamp(34px, 6vw, 46px); }
+h2 { font-size: 25px; }
+h3 { font-size: 17px; font-weight: 600; line-height: 1.4; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* 프로필 */
+.hero {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: clamp(40px, 7vw, 76px) 20px clamp(36px, 6vw, 60px);
+  background: var(--hero);
+  text-align: center;
+}
+.hero p { max-width: 58ch; text-wrap: balance; }
+.hero .role { color: var(--soft); font-weight: 500; }
+.photo { width: 200px; height: 200px; margin-bottom: 8px; border-radius: 50%; object-fit: cover; }
+
+/* 태그, 링크 버튼 */
+.tags { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--soft); font-size: 14px; }
+.hero .tags { justify-content: center; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero .links { justify-content: center; margin-top: 8px; }
+.links a, .soon, button, select {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+select { font-size: 16px; }
+.links svg { flex: none; width: 18px; height: 18px; }
+.links .soon { border-style: dashed; background: none; color: var(--soft); cursor: default; }
+.links a:hover, button:hover, select:hover { border-color: var(--accent); color: var(--accent); }
+.links .primary, .links .primary:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* 본문 */
+main { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+section { padding-top: clamp(44px, 7vw, 68px); }
+section > h2 { margin-bottom: 20px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+[hidden] { display: none !important; }
+
+.rows li { display: grid; grid-template-columns: 140px 1fr; gap: 4px 20px; padding: 9px 0; }
+.rows time, .rows span { color: var(--soft); font-size: 15px; line-height: 1.75; }
+.rows div p { color: var(--soft); }
+.more { margin-top: 12px; }
+
+article { display: grid; grid-template-columns: 320px 1fr; gap: 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+article > img, .fig img { display: block; width: 100%; height: auto; border-radius: 8px; }
+/* 논문 그림: 흰 배경 위에 표시, 누르면 원본 크기로 열림 */
+.fig { align-self: start; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: #ffffff; }
+.fig:hover { border-color: var(--accent); }
+article > div { display: grid; gap: 6px; align-content: start; }
+.authors { color: var(--soft); }
+.authors strong { color: var(--ink); }
+.venue { color: var(--accent); font-weight: 500; }
+article .links { margin-top: 6px; }
+summary { width: fit-content; padding: 10px 0; color: var(--accent); font-size: 15px; cursor: pointer; }
+pre { margin: 0; padding: 14px 16px; overflow-x: auto; border-radius: 8px; background: var(--hero); font: 13px/1.6 Consolas, monospace; overflow-wrap: normal; }
+
+footer { max-width: 860px; margin: 0 auto; padding: 72px 20px 40px; color: var(--soft); font-size: 14px; }
+
+@media (max-width: 640px) {
+  article { grid-template-columns: 1fr; gap: 16px; }
+  .rows li { grid-template-columns: 1fr; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
