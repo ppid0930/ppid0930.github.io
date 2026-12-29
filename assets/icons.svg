@@ -5,6 +5,9 @@
   <symbol id="review" viewBox="0 0 20 20">
     <path d="M10 5.2C8 3.8 5.300 3.500 2.500 3.800v11.600c2.800-.3 5.500 0 7.500 1.400 2-1.400 4.700-1.700 7.500-1.400V3.800C14.700 3.500 12 3.800 10 5.200zM10 5.200v11.600" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </symbol>
+  <symbol id="page" viewBox="0 0 20 20">
+    <path d="M10 2.5a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM2.500 10h15M10 2.500c2.200 2.100 3.300 4.600 3.300 7.500s-1.100 5.400-3.300 7.500c-2.200-2.100-3.300-4.600-3.300-7.500s1.100-5.400 3.300-7.500z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  </symbol>
   <symbol id="email" viewBox="0 0 24 24">
     <path d="M2.500 4.500h19v15h-19zM2.500 5.500l9.500 7.500 9.500-7.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
   </symbol>
