@@ -49,7 +49,8 @@ a:hover { text-decoration-thickness: 2px; }
 .photo { width: 200px; height: 200px; margin-bottom: 8px; border-radius: 50%; object-fit: cover; }
 
 /* 태그, 링크 버튼 */
-.tags { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--soft); font-size: 14px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; }
+.tags li { padding: 2px 10px; border: 1px solid var(--rule); border-radius: 6px; background: light-dark(#ffffffb3, #ffffff12); color: var(--accent); }
 .hero .tags { justify-content: center; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; }
 .hero .links { justify-content: center; margin-top: 8px; }
@@ -70,6 +71,8 @@ a:hover { text-decoration-thickness: 2px; }
 }
 select { font-size: 16px; }
 .links svg { flex: none; width: 18px; height: 18px; }
+.links .icon { justify-content: center; width: 48px; height: 48px; padding: 0; border-radius: 50%; }
+.links .icon svg { width: 22px; height: 22px; }
 .links .soon { border-style: dashed; background: none; color: var(--soft); cursor: default; }
 .links a:hover, button:hover, select:hover { border-color: var(--accent); color: var(--accent); }
 .links .primary, .links .primary:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
